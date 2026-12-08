@@ -1,16 +1,21 @@
-## Hi there 👋
+# PMO Hacks
 
-<!--
-**pmohacks/pmohacks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Get free project management training, Monday-ready PMO templates, and open-source AI workflow kits built for real delivery work.
 
-Here are some ideas to get you started:
+Start learning or grab the free library at **[pmohacks.com](https://pmohacks.com)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open-Source Starter Kits
+
+| Kit | What it gives you | Licence |
+|---|---|---|
+| **[ai-dashboard-kit](https://github.com/pmohacks/ai-dashboard-kit)** | Plain-text Markdown starter kit with a guided Q&A interview to build a live dashboard around your real inputs. | MIT |
+| **[three-gate-release-kit-starter](https://github.com/pmohacks/three-gate-release-kit-starter)** | Strategy alignment gate, workflow rules, and local pre-push safety hooks so AI edits never ship straight to live. | MIT |
+
+## Free Learning & Resources on pmohacks.com
+
+- **PM Pathway & Free Courses:** Learn project management from scratch in bite-sized lessons, then climb through Scrum Master, Product Owner, PMP, and executive PfMP prep at [pmohacks.com/courses](https://pmohacks.com/courses).
+- **Working PM Templates:** Practical RAID logs, executive decision briefs, and AI workflow playbooks you can copy, paste, and use on Monday.
+
+## Find PMO Hacks
+
+[Website](https://pmohacks.com) · [LinkedIn](https://www.linkedin.com/company/pmohacks) · [X](https://x.com/PMOHACKS) · [Instagram](https://www.instagram.com/pmohacks) · [YouTube](https://pmohacks.com/yt)
