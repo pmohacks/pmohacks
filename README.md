@@ -1,6 +1,6 @@
 # PMO Hacks
 
-Get free project management training, Monday-ready PMO templates, and open-source AI workflow kits built for real delivery work.
+Get free project management training, practical PMO templates, and open-source AI workflow kits built for real delivery work.
 
 Start learning or grab the free library at **[pmohacks.com](https://pmohacks.com)**.
 
@@ -14,7 +14,7 @@ Start learning or grab the free library at **[pmohacks.com](https://pmohacks.com
 ## Free Learning & Resources on pmohacks.com
 
 - **PM Pathway & Free Courses:** Learn project management from scratch in bite-sized lessons, then climb through Scrum Master, Product Owner, PMP, and executive PfMP prep at [pmohacks.com/courses](https://pmohacks.com/courses).
-- **Working PM Templates:** Practical RAID logs, executive decision briefs, and AI workflow playbooks you can copy, paste, and use on Monday.
+- **Working PM Templates:** Practical RAID logs, executive decision briefs, and AI workflow playbooks you can copy, paste, and put to work right away.
 
 ## Find PMO Hacks
 
